@@ -1,171 +1,107 @@
-<!-- Header -->
-<h2 align="center">Hi 👋, I'm MD. NASIF RAFIDI</h2>
-<h4 align="center">Visionary Tech Leader | IT Manager | Web & App Developer</h4>
+<p align="center">
+  <img width="100%" alt="Md. Nasif Rafidi — Software, Machine Learning, and Embedded Systems" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1023,55:19375C,100:157B82&amp;height=205&amp;section=header&amp;text=Md.%20Nasif%20Rafidi&amp;fontSize=55&amp;fontColor=F0FAFA&amp;fontAlignY=38&amp;desc=SOFTWARE%20%20%2F%20%20MACHINE%20LEARNING%20%20%2F%20%20EMBEDDED%20SYSTEMS&amp;descSize=14&amp;descAlignY=61" />
+</p>
 
-![hire-full-stack-developers1546507474317-1](https://github.com/user-attachments/assets/232c2490-65af-4dc4-91ac-eb8b5f17c3bf)
+<p align="center">
+  <strong>Computer Science &amp; Engineering at AIUB</strong>
+  &nbsp;·&nbsp; Bangladesh
+</p>
 
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Nasif17&label=Profile%20views&color=0e75b6&style=flat" alt="Nasif17" />
+<p align="center">
+  <a href="https://nasif17.github.io/Nasif/"><strong>Portfolio ↗</strong></a>
+  &nbsp; / &nbsp;
+  <a href="https://nasif17.github.io/Nasif/#research">Research notes</a>
+  &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/md-nasif-rafidi-63a13b265/">LinkedIn</a>
+  &nbsp; / &nbsp;
+  <a href="mailto:rafidinasif117@gmail.com">Email me</a>
 </p>
 
 ---
 
-## 🚀 About Me
+## What I work on
 
-I am currently the IT Manager at Epitaxial Marketing, passionate about project management, web development, and immersive experiences.
-- 🎓 Pursuing B.Sc. in Computer Science and Engineering at AIUB
-- 🏆 Leadership training, Harvard University's Aspire Institute
-- 💼 Internship: App Developer, Epitaxial Marketing
-- 📊 Strong experience in Java, C++, Unreal Engine, MySQL, CAD, and project management
-- 🌱 I love mentorship, innovation, and boosting team performance
+Give me a paragraph, a spectrum, or a sensor reading, and my first question is usually the same: **what can we learn from this signal?**
 
----
+That question has taken me from identifying ethnic languages in Bangladesh to co-authoring a paper on mid-infrared light. I also build software for everyday work, including payroll, student services, and agricultural operations. My experience at Epitaxial Marketing spans IT management and web development.
 
-## 🔥 Skills
+## Selected builds
 
-<div align="center" style="background-color:#1e1e1e; padding:20px; border-radius:12px;">
-  
-  <!-- Row 1 -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" />
-  
-  <br/><br/>
-  
-  <!-- Row 2 -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" width="40" />
-<img src="https://th.bing.com/th/id/OIP.J85EtBLS9adCNk-khVGpeQHaDC?w=317&h=143&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Tailwind CSS Logo with Wordmark" width="40" />
- <img width="40"  alt="Unofficial_JavaScript_logo_2 svg" src="https://github.com/user-attachments/assets/41b96477-9bbd-405e-8749-f8cb956fae7b" />
+| Project | What you’ll find |
+| :--- | :--- |
+| **[University Payroll Management System ↗](https://github.com/Nasif17/UPMS)** | A React and Tailwind interface backed by an Express API and an Oracle database. The repository includes the database schema and sample data. |
+| **[House Price Prediction · Bangladesh ↗](https://github.com/Nasif17/RESEARCH-Real-State)** | A Python notebook that uses location, floor area, bedrooms, and bathrooms to estimate property prices with XGBoost. |
+| **[AgriFish ↗](https://github.com/Nasif17/AgriFish-Digital-Fisheries-Agriculture-Platform-main)** | A PHP application for managing products, orders, and users across fisheries and agricultural operations. |
 
+<details>
+<summary><strong>More from the workbench</strong> — Java, circuits, and CAD</summary>
 
+- **University Management System** — Built a Java application for student records and university services.
+- **Library Management System** — Organized library services around a relational database.
+- **Smart Rickshaw** — Combined Arduino, sensors, and control logic in a rickshaw prototype.
+- **Traffic System Circuit** — Simulated the switching sequence of a traffic controller.
+- **Class AB Audio Amplifier** — Built an electronics project to study audio signal amplification.
+- **Shopping Mall CAD Design** — Modeled a shopping mall layout using CAD.
 
+</details>
 
+## Research notes
 
+**Language / How much work does a model repeat?**  
+I co-authored a paper on reusing linguistic computations in multilingual text generation, published at IEEE QPAIN 2026. A related interest is a question closer to home: how can a model distinguish between ethnic languages in Bangladesh from a sample of text?  
+[Read the QPAIN paper ↗](https://doi.org/10.1109/QPAIN69676.2026.11546324) · [Explore the language identification project ↗](https://github.com/Nasif17/RESEARCH-Ethnic-NLP-)
 
+**Light / Can an optical fiber help screen for chemical markers?**  
+For IEEE OMLET 2026, I co-authored a simulation study of an As₂S₃ hollow-defect fiber. We studied how its dispersion could shape a broadband mid-infrared light source for chemical-marker screening. The paper was accepted and presented in Nairobi, Kenya.  
+[View the Paper 878 certificate ↗](https://github.com/Nasif17/Nasif/blob/main/assets/certificates/OMLET-2026-Certificate-878.pdf)
 
->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" />
-  
+**Storage / What happens to a file reference when the file moves?**  
+At iCONEECT 2026, I presented **SHARP**, our work on using content fingerprints to recover file references across local and cloud storage.  
+[View the SHARP presentation record ↗](https://github.com/Nasif17/Nasif/blob/main/assets/certificates/iconeect-2026-sharp-presentation.pdf)
 
-  
-  <br/><br/>
-  
-  <!-- Row 3 -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="40" />
+<details>
+<summary><strong>Other research interests</strong></summary>
 
- 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" />
- 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="40" />
+- **Financial time series** — My undergraduate thesis explored self-supervised methods for detecting unusual patterns in currency-market data.
+- **Medical imaging** — I reviewed how self-supervised learning is used for representation learning, segmentation, and anomaly detection.
+- **Healthcare systems** — At ICCA 2026, I presented a paper on automatically logging medications to support patient adherence.
+- **Quantum computing** — I co-authored *ClusterFlow*, a simulation framework for studying resource use and loss in cluster-state subroutines.
 
+</details>
 
+## Tools I reach for
 
-  
-  <br/><br/>
-  
-  <!-- Row 4 -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" width="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino Logo" width="40" />
+| When I’m working on… | I use… |
+| :--- | :--- |
+| **Data and models** | Python · Pandas · PyTorch · XGBoost · Matplotlib |
+| **Web applications** | JavaScript · React · PHP · Laravel · Tailwind CSS · WordPress |
+| **Databases** | SQL · MySQL · Oracle · PL/SQL |
+| **Systems and hardware** | C++ · C# · Java · Arduino · Unreal Engine · CAD |
+| **Development workflows** | Git · Bash · PowerShell · VS Code |
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/atom/atom-original.svg" width="40" />
- 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" width="40" />
-  
-</div>
+## Beyond the repository
 
----
+In November 2026, I earned **second runner-up** at AIUB’s Interdisciplinary Research Poster Competition. You can see the crest and certificate in my portfolio. I also volunteer with the IEEE AIUB Student Branch and completed the Aspire Leaders Program.
 
-## 🛠 Projects
+[View the award crest ↗](https://nasif17.github.io/Nasif/#crest) · [Browse certificates ↗](https://nasif17.github.io/Nasif/#certificates)
 
-- **University Management System**  
-  Built in Java; managed data and student services effectively.
+## GitHub activity
 
-- **Library Management System**  
-  Database project that organizes and automates library services.
-
-- **Traffic System Circuit**  
-  An electrical circuit simulation for smart traffic control.
-
-- **AB Class Audio Amplifier**  
-  An electronics project demonstrating signal amplification.
-
-- **Shopping Mall CAD Design**  
-  A computer-aided design project modeling a mall layout.
+<p align="center">
+  <a href="https://github.com/Nasif17?tab=repositories">
+    <img width="100%" alt="GitHub contribution activity for Nasif17" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nasif17&amp;theme=github_dark" />
+  </a>
+</p>
 
 ---
 
-## 📬 Contact
+<p align="center">
+  <strong>Working on a Bangla NLP dataset, an optical simulation, or an embedded prototype?</strong><br />
+  I’d like to hear what you’re testing.
+</p>
 
-- 📧 Email: [rafidinasif117@gmail.com](mailto:rafidinasif117@gmail.com)
-- 📱 Phone: +880 1590060106
-- 🌐 [LinkedIn: md-nasif-rafidi](https://www.linkedin.com/in/md-nasif-rafidi-63a13b265)
-- 📍 Location: Jhenaidah, Dhaka, Bangladesh
-
----
-
-
-
-# 📊 GitHub Stats 📊
-
-| **Streak Stats** | **General Stats** |
-|------------------|-------------------|
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nasif17&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=blue-green)
-
-
-| **Most Used Languages** | **Profile Summary** |
-|------------------------|---------------------|
-| ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nasif17&layout=compact&theme=blue-green) | ![Profile Summary](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nasif17&theme=blue_green) |
-
-
----
-## 🧑‍🔬 Research & Expertise
-
-As a passionate researcher, my work spans across Machine Learning, Computer Vision, Data Analysis, and IoT systems. My expertise includes developing and applying advanced machine learning models in diverse real-world domains, including language identification, medical imaging, smart transportation, and property valuation.
-
-### 🔬 Research Topics
-
-- **Automatic Language Identification of Ethnic Texts in Bangladesh Using Machine Learning Techniques**  
-  Developed supervised learning models for distinguishing ethnic languages, leveraging NLP feature extraction and classification algorithms.
-
-- **Self-Supervised Learning for Medical Image Analysis: A Systematic Review**  
-  Conducted a comprehensive review of self-supervised methods for medical imaging, focusing on representation learning, anomaly detection, and segmentation using CNNs, Transformers, and autoencoders.
-
-- **Predicting Real Estate Prices in Major Bangladeshi Cities: A Machine Learning Approach Using XGBoost**  
-  Built robust regression models with XGBoost to forecast property prices, utilizing feature engineering and data visualization for actionable insights.
-
-- **Arduino Based Smart Rickshaw Control System**  
-  Designed and implemented smart control systems for rickshaws using Arduino and IoT sensors, integrating ML models for safety and efficiency.
-
----
-
-### 🏆 My Machine Learning & Research Expertise
-
-- **Model Development:** Proficient in supervised, unsupervised, and self-supervised learning, including XGBoost, Random Forest, CNNs, Transformers, and Autoencoders.
-- **NLP & Text Analytics:** Specialized in language identification, sentiment analysis, and text classification for ethnic and low-resource languages.
-- **Medical Imaging:** Experienced in deep learning for image segmentation, classification, and anomaly detection.
-- **IoT & Embedded Systems:** Skilled in Arduino programming and integrating ML models with IoT devices for smart automation.
-- **Data Analytics & Visualization:** Expertise in Python, Pandas, Matplotlib, and advanced data preprocessing techniques.
-
-Feel free to connect for collaborations in Machine Learning, Computer Vision, and IoT research!
-
-## 🧑‍💻 Tech Stack
-
-- **Languages:** Java, C++, HTML, CSS, MySQL
-- **Frameworks:** Unreal Engine, WordPress
-- **Tools:** Tailwind CSS, Autoprefixer, PostCSS, CAD
-
----
-
-<footer align="center">
-  &copy; 2025 MD. NASIF RAFIDI — Built with ❤️ and Tailwind CSS.
-</footer>
+<p align="center">
+  <a href="mailto:rafidinasif117@gmail.com">rafidinasif117@gmail.com</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/md-nasif-rafidi-63a13b265/">Connect on LinkedIn ↗</a>
+</p>
