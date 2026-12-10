@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="424" viewBox="0 0 556 424" role="img" aria-labelledby="title desc">
+<title id="title">Inside the projects</title><desc id="desc">University payroll: JavaScript 76.0%, PLSQL 23.0%, CSS 0.8%, Other 0.2%. Housing prices: Jupyter Notebook 100.0%. AgriFish: PHP 78.4%, CSS 20.7%, JavaScript 0.8%.</desc>
+<rect x="1" y="1" width="554" height="422" rx="14" fill="#101a24" stroke="#374852"/>
+<text x="24.00" y="42.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700">Inside the projects</text>
+<text x="24.00" y="68.00" fill="#aabdc6" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400">Share of classified source bytes in each featured repository</text>
+<text x="24.00" y="105.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">University payroll</text>
+<rect x="24.000" y="116" width="386.180" height="12" fill="#efd97e"/>
+<circle cx="28" cy="145" r="4" fill="#efd97e"/>
+<text x="38.00" y="149.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400">JavaScript  76.0%</text>
+<rect x="410.180" y="116" width="116.779" height="12" fill="#a7f9ce"/>
+<circle cx="287" cy="145" r="4" fill="#a7f9ce"/>
+<text x="297.00" y="149.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400">PLSQL  23.0%</text>
+<rect x="526.960" y="116" width="3.864" height="12" fill="#c5b0ff"/>
+<circle cx="28" cy="164" r="4" fill="#c5b0ff"/>
+<text x="38.00" y="168.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400">CSS  0.8%</text>
+<rect x="530.824" y="116" width="1.176" height="12" fill="#81949e"/>
+<circle cx="287" cy="164" r="4" fill="#81949e"/>
+<text x="297.00" y="168.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400">Other  0.2%</text>
+<text x="24.00" y="210.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Housing prices</text>
+<rect x="24.000" y="221" width="508.000" height="12" fill="#ffc58a"/>
+<circle cx="28" cy="250" r="4" fill="#ffc58a"/>
+<text x="38.00" y="254.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400">Jupyter Notebook  100.0%</text>
+<text x="24.00" y="315.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">AgriFish</text>
+<rect x="24.000" y="326" width="398.495" height="12" fill="#aebcff"/>
+<circle cx="28" cy="355" r="4" fill="#aebcff"/>
+<text x="38.00" y="359.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400">PHP  78.4%</text>
+<rect x="422.495" y="326" width="105.195" height="12" fill="#c5b0ff"/>
+<circle cx="287" cy="355" r="4" fill="#c5b0ff"/>
+<text x="297.00" y="359.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400">CSS  20.7%</text>
+<rect x="527.690" y="326" width="4.310" height="12" fill="#efd97e"/>
+<circle cx="28" cy="374" r="4" fill="#efd97e"/>
+<text x="38.00" y="378.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400">JavaScript  0.8%</text>
+<text x="24.00" y="406.00" fill="#aabdc6" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">GitHub Linguist  ·  10 Dec 2026</text>
+</svg>

@@ -20,6 +20,17 @@ I’m **Nasif**, a Computer Science and Engineering student at AIUB in Banglades
   <a href="https://github.com/Nasif17/AgriFish-Digital-Fisheries-Agriculture-Platform-main"><img src="./profile-art/agrifish.svg" width="270" alt="AgriFish — a PHP application for fisheries and agriculture. Open repository."></a>
 </p>
 
+<p align="center">
+  <img src="./profile-art/project-languages.svg" width="440" alt="Language share by source bytes for University payroll, Housing prices, and AgriFish.">
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <img src="./profile-art/contribution-orbit.svg" width="405" alt="Twelve monthly contribution totals, arranged clockwise from the oldest month.">
+  <img src="./profile-art/language-footprint.svg" width="405" alt="The six languages that appear in the most public, non-fork projects. Each filled dot represents one project.">
+</p>
+
 ## From my research notebook
 
 **Language models ⟶ Reusing computation**  
@@ -45,13 +56,6 @@ A stored path can break when someone moves a file. In **SHARP**, we explored usi
 ## Beyond the screen
 
 I earned **second runner-up** at AIUB’s 2026 Interdisciplinary Research Poster Competition. I’ve also worked in IT management and web development at Epitaxial Marketing, volunteered with the IEEE AIUB Student Branch, and completed the Aspire Leaders Program. [See the award crest ↗](https://nasif17.github.io/Nasif/#crest)
-
-<details>
-<summary><b>GitHub activity</b></summary>
-
-![Nasif17's GitHub contribution activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nasif17&theme=github_dark)
-
-</details>
 
 ---
 

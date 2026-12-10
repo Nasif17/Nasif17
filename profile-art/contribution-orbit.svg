@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="390" viewBox="0 0 440 390" role="img" aria-labelledby="title desc">
+<title id="title">Contribution orbit</title><desc id="desc">12 contributions through 10 Dec 2026. Jan 2026 1, Feb 2026 0, Mar 2026 3, Apr 2026 0, May 2026 1, Jun 2026 1, Jul 2026 0, Aug 2026 2, Sep 2026 0, Oct 2026 0, Nov 2026 2, Dec 2026 2.</desc>
+<rect x="1" y="1" width="438" height="388" rx="14" fill="#101a24" stroke="#374852"/>
+<text x="24.00" y="42.00" fill="#f1f3e9" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700">Contribution orbit</text>
+<text x="24.00" y="68.00" fill="#aabdc6" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400">Monthly contributions through 10 Dec 2026</text>
+<circle cx="220" cy="218" r="54" fill="none" stroke="#374852" stroke-dasharray="2 5"/>
+<circle cx="220" cy="218" r="75" fill="none" stroke="#374852" stroke-dasharray="2 5"/>
+<circle cx="220" cy="218" r="96" fill="none" stroke="#374852" stroke-dasharray="2 5"/>
+<path d="M220.00 164.00L220.00 122.00" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<path d="M220.00 164.00L220.00 150.00" stroke="#a7f9ce" stroke-width="9" stroke-linecap="round"/>
+<text x="220.00" y="96.00" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">JAN</text>
+<text x="220.00" y="112.00" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">1</text>
+<path d="M247.00 171.23L268.00 134.86" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<text x="280.50" y="112.21" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">FEB</text>
+<text x="280.50" y="128.21" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">0</text>
+<path d="M266.77 191.00L303.14 170.00" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<path d="M266.77 191.00L303.14 170.00" stroke="#a7f9ce" stroke-width="9" stroke-linecap="round"/>
+<text x="324.79" y="156.50" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">MAR</text>
+<text x="324.79" y="172.50" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">3</text>
+<path d="M274.00 218.00L316.00 218.00" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<text x="341.00" y="217.00" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">APR</text>
+<text x="341.00" y="233.00" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">0</text>
+<path d="M266.77 245.00L303.14 266.00" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<path d="M266.77 245.00L278.89 252.00" stroke="#a7f9ce" stroke-width="9" stroke-linecap="round"/>
+<text x="324.79" y="277.50" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">MAY</text>
+<text x="324.79" y="293.50" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">1</text>
+<path d="M247.00 264.77L268.00 301.14" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<path d="M247.00 264.77L254.00 276.89" stroke="#a7f9ce" stroke-width="9" stroke-linecap="round"/>
+<text x="280.50" y="321.79" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">JUN</text>
+<text x="280.50" y="337.79" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">1</text>
+<path d="M220.00 272.00L220.00 314.00" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<text x="220.00" y="338.00" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">JUL</text>
+<text x="220.00" y="354.00" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">0</text>
+<path d="M193.00 264.77L172.00 301.14" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<path d="M193.00 264.77L179.00 289.01" stroke="#a7f9ce" stroke-width="9" stroke-linecap="round"/>
+<text x="159.50" y="321.79" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">AUG</text>
+<text x="159.50" y="337.79" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">2</text>
+<path d="M173.23 245.00L136.86 266.00" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<text x="115.21" y="277.50" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">SEP</text>
+<text x="115.21" y="293.50" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">0</text>
+<path d="M166.00 218.00L124.00 218.00" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<text x="99.00" y="217.00" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">OCT</text>
+<text x="99.00" y="233.00" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">0</text>
+<path d="M173.23 191.00L136.86 170.00" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<path d="M173.23 191.00L148.99 177.00" stroke="#a7f9ce" stroke-width="9" stroke-linecap="round"/>
+<text x="115.21" y="156.50" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">NOV</text>
+<text x="115.21" y="172.50" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">2</text>
+<path d="M193.00 171.23L172.00 134.86" stroke="#374852" stroke-width="9" stroke-linecap="round"/>
+<path d="M193.00 171.23L179.00 146.99" stroke="#a7f9ce" stroke-width="9" stroke-linecap="round"/>
+<text x="159.50" y="112.21" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="400">DEC</text>
+<text x="159.50" y="128.21" fill="#f1f3e9" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">2</text>
+<text x="220.00" y="221.00" fill="#a7f9ce" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700">12</text>
+<text x="220.00" y="239.00" fill="#aabdc6" text-anchor="middle" font-family="Consolas,monospace" font-size="11" font-weight="400">TOTAL</text>
+<text x="24.00" y="369.00" fill="#aabdc6" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">Jan 2026 – Dec 2026  ·  GitHub profile calendar</text>
+</svg>
