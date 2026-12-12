@@ -1,4 +1,9 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./profile-art/coder-still.png">
+  <img src="./profile-art/coder.gif" width="100%" alt="An office worker at a desktop computer in a cubicle.">
+</picture>
+
+<picture>
   <source media="(max-width: 600px)" srcset="./profile-art/hero-mobile.svg">
   <img src="./profile-art/hero.svg" width="100%" alt="Md. Nasif Rafidi | AI research and software development | Bangladesh">
 </picture>
