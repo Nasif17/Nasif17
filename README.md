@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./profile-art/hero-mobile.svg">
-  <img src="./profile-art/hero.svg" width="100%" alt="Md. Nasif Rafidi | AI research and software development | Bangladesh">
+  <img src="./profile-art/hero.svg" width="100%" alt="Md. Nasif Rafidi | AI research and software development | Bangladesh. A processor hovers above glowing circuits as binary digits rise.">
 </picture>
 
 <p align="center">
@@ -42,7 +42,7 @@ I’m **Nasif**, a Computer Science and Engineering student at AIUB in Banglades
 When a multilingual model generates text, what work can it reuse? I co-authored a paper on caching linguistic computations to reduce latency, published at IEEE QPAIN 2026. [Read the paper ↗](https://doi.org/10.1109/QPAIN69676.2026.11546324)
 
 **Photonics ⟶ Simulating light in a hollow-defect fiber**  
-The optical ring in my header is an illustration inspired by Paper 878. For IEEE OMLET 2026, I co-authored a simulation study of an As₂S₃ fiber as a broadband mid-infrared light source for chemical-marker screening. [Presentation certificate ↗](https://github.com/Nasif17/Nasif/blob/main/assets/certificates/OMLET-2026-Certificate-878.pdf)
+For IEEE OMLET 2026, I co-authored a simulation study of an As₂S₃ fiber as a broadband mid-infrared light source for chemical-marker screening. [Presentation certificate ↗](https://github.com/Nasif17/Nasif/blob/main/assets/certificates/OMLET-2026-Certificate-878.pdf)
 
 **File systems ⟶ Finding a file after it moves**  
 A stored path can break when someone moves a file. In **SHARP**, we explored using fingerprints of the contents to resolve references across local and cloud storage. I presented the paper at iCONEECT 2026. [SHARP presentation ↗](https://github.com/Nasif17/Nasif/blob/main/assets/certificates/iconeect-2026-sharp-presentation.pdf)
