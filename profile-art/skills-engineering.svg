@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="232" viewBox="0 0 440 232" role="img" aria-labelledby="title desc">
+<title id="title">Software &amp; hardware</title>
+<desc id="desc">Arduino, IoT, Circuit simulation, CAD, Unreal Engine 5, App development, Testing, Debugging.</desc>
+<!-- Logos adapted from https://github.com/devicons/devicon at 32fe1d3b3f36ad11f90ab94f7db59738139c2bf6
+The MIT License (MIT)
+
+Copyright (c) 2015 konpa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+-->
+<style>text {font-family:Arial, Helvetica, sans-serif}</style>
+<rect x="4" y="4" width="432" height="224" rx="12" fill="#101a24" stroke="#354958" stroke-width="1.2"/>
+<text x="24" y="40" fill="#c4afff" font-size="22" font-weight="700">Software &amp; hardware</text>
+<g stroke="#c4afff" fill="none" stroke-width="1.5"><path d="M331 33h20l9-9h33m-33 14h14l6-6h32" opacity=".58"/><circle cx="396" cy="24" r="3"/><circle cx="413" cy="32" r="2" fill="#c4afff"/></g>
+<path d="M24 56h392" stroke="#30414f"/>
+<g fill="#edf4f5" font-size="16.5">
+  <!-- Arduino -->
+  <svg x="24.5" y="68.5" width="25" height="25" viewBox="0 0 128 128" fill="#f2f6ff"><g fill="#00979c" fill-rule="evenodd"><path d="M.3 66.5v-9.6c.2-.1.2-.3.2-.5 3-13.1 11.2-21 24.2-24.1 1.1-.3 2.3-.2 3.4-.6h6.4c.1.2.4.1.6.1 6.4.7 12.2 3 17.3 7 4.4 3.3 7.8 7.5 10.9 12 .4.6.6.6 1 0 1.8-2.6 3.7-5.1 5.9-7.4 5.3-5.7 11.7-9.7 19.5-11.1 1.1-.3 2.4-.2 3.5-.6h6.2c.1.2.3.1.5.1 1.9.2 3.7.6 5.5 1.1 13.4 3.9 22.9 16.2 22.1 30.1-.6 11.7-6.5 20.1-16.8 25.4-5.1 2.8-10.7 3.5-16.5 3.4-7.6-.1-14.2-2.7-19.9-7.7-4-3.5-7.1-7.7-10-12.1-.4-.6-.6-.5-1 .1-1.8 2.7-3.7 5.4-5.9 8-3.9 4.4-8.4 8-14 9.9-6.9 2.4-13.9 2.5-20.9.6-10.1-2.9-17-9.3-20.8-19.1-.6-1.6-.9-3.4-1.4-5zm31.8 14.7c5.7.2 10.6-1.7 14.8-5.6 4.3-4 7.4-9 10.5-13.9.1-.3.1-.5-.1-.8-2.6-4.1-5.3-8.2-8.9-11.6-6.9-6.6-15-8.8-24.1-5.9-7.5 2.5-12.3 7.8-13.4 15.8-1.1 7.5 1.8 13.5 7.8 18 4 2.9 8.5 4.1 13.4 4zm63.4 0c2.2 0 4.4-.1 6.5-.7 7.9-2.4 13.1-7.3 14.6-15.5 1.5-8.1-1.6-14.6-8.4-19.2-7.5-5.2-18.4-4.7-26 1-5.1 3.8-8.5 8.9-11.9 14.2-.2.3-.1.5 0 .8 2.7 4.3 5.4 8.6 8.9 12.3 4.4 4.7 9.7 7.4 16.3 7.1zm0 0"/><path d="M32 58.5c3.2 0 6.5.1 9.7 0 .8 0 .9.2.9 1-.1.9-.1 1.8 0 2.7.1.8-.1 1-1 1H28.8c-2.2 0-4.4-.1-6.6 0-.7 0-.9-.2-.9-1 .1-.9.1-1.8 0-2.8 0-.7.2-.9.9-.9 3.2.1 6.5 0 9.8 0zm63-6.4c.8 0 1.6.1 2.3 0 .5 0 .7.2.7.7-.1 1.4 0 2.8-.1 4.2 0 .7.2.9.9.9 1.3-.1 2.7 0 4.1-.1.6 0 .8.1.8.8v4.6c0 .5-.2.7-.7.7-1.4-.1-2.8 0-4.3-.1-.6 0-.8.2-.8.8.1 1.4 0 2.8.1 4.2 0 .6-.2.9-.8.9-1.5-.1-3-.1-4.5 0-.6 0-.8-.2-.8-.8.1-1.5 0-2.9.1-4.4 0-.5-.2-.7-.7-.7-1.4.1-2.8 0-4.2.1-.8 0-.9-.3-.9-.9 0-1.4.1-2.8 0-4.2-.1-.8.3-1 1-1 1.4.1 2.7 0 4.1.1.5 0 .7-.2.7-.7-.1-1.4 0-2.9-.1-4.3 0-.6.2-.8.8-.8.8.1 1.5 0 2.3 0zm29.852-27.623c-.133.199-.18.265-.223.332-.242.363-.055 1.097-.664 1.086-.54-.012-.403-.684-.594-1.051-.05-.098-.11-.188-.277-.461 0 .504.008.789 0 1.078-.008.195.035.441-.274.457-.312.016-.293-.234-.297-.43-.007-.68-.007-1.355-.003-2.031 0-.23-.036-.496.324-.504.27-.004.504-.015.617.336.144.43.195.91.527 1.324.317-.402.371-.867.492-1.293.102-.347.317-.37.598-.37.356.003.34.253.344.488.004.68.004 1.355-.004 2.035-.004.191.023.445-.281.449-.305 0-.282-.242-.285-.442-.008-.289 0-.574 0-1.003zm-3.712-1.532c.087 0 .18-.015.262 0 .325.063.828-.187.934.2.144.543-.426.27-.668.386-.242.117-.195.332-.2.528-.011.468-.007.937-.007 1.406 0 .258-.05.473-.383.46-.305-.01-.293-.234-.293-.437a36.975 36.975 0 01-.004-1.316c.012-.375.016-.727-.523-.676-.188.016-.352-.039-.352-.277 0-.328.254-.262.442-.27.265-.012.527-.004.793-.004zm0 0"/></g></svg>
+  <text x="60" y="86.5">Arduino</text>
+  <!-- IoT -->
+  <svg x="228.5" y="68.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M2 7q10-10 20 0M5 11q7-7 14 0M8 15q4-4 8 0M12 17a2 2 0 1 0 .01 0" stroke="#a2e7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
+  <text x="264" y="86.5">IoT</text>
+  <!-- Circuit simulation -->
+  <svg x="24.5" y="107.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M5 3a2 2 0 1 0 .01 0M19 17a2 2 0 1 0 .01 0M5 7v6l6 6h6M19 3a2 2 0 1 0 .01 0M19 7v6M12 3v7l4 4" stroke="#81f4d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
+  <text x="60" y="125.5">Circuit simulation</text>
+  <!-- CAD -->
+  <svg x="228.5" y="107.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M8 5l9 5" stroke="#a4b9ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
+  <text x="264" y="125.5">CAD</text>
+  <!-- Unreal Engine 5 -->
+  <svg x="24.5" y="146.5" width="25" height="25" viewBox="0 0 128 128" fill="#f2f6ff"><g fill-rule="evenodd"><path d="M100.61 72.875c-1.063 5.121-5.785 18.266-20.852 25.379l-6.05-6.8-10.212 10.261A37.67 37.67 0 0133.7 86.43c1.086.34 2.203.551 3.336.63 1.672.03 3.485-.583 3.485-3.391V55.974a4.57 4.57 0 00-5.735-4.57c-4.726 1.089-8.504 12.882-8.504 12.882a37.509 37.509 0 0112.98-28.738 38.043 38.043 0 0119.148-8.836c-5.16 2.942-8.058 7.739-8.058 11.762 0 6.477 3.898 5.692 5.054 4.739v37.379c.196.468.453.91.762 1.316a5.528 5.528 0 004.516 2.285c3.902 0 8.968-4.457 8.968-4.457V49.478c0-3.078-2.32-6.793-4.644-8.07 0 0 4.3-.762 7.621 1.777a28.338 28.338 0 011.984-2.183c7.747-7.598 15.04-9.762 21.117-10.844 0 0-11.047 8.683-11.047 20.332 0 8.664.223 29.789.223 29.789 4.098 3.957 10.195-1.758 15.703-7.403z"/><path d="M64 2.383C29.973 2.383 2.383 29.973 2.383 64S29.973 125.617 64 125.617 125.617 98.027 125.617 64 98.027 2.383 64 2.383zm0 120.77C31.332 123.153 4.848 96.669 4.848 64 4.852 31.333 31.336 4.849 64.004 4.853c32.668 0 59.148 26.484 59.148 59.152S96.668 123.157 64 123.157z"/></g></svg>
+  <text x="60" y="164.5">Unreal Engine 5</text>
+  <!-- App development -->
+  <svg x="228.5" y="146.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2zM10 18h4M10 8l-2 2 2 2M14 8l2 2-2 2" stroke="#fcadce" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
+  <text x="264" y="164.5">App development</text>
+  <!-- Testing -->
+  <svg x="24.5" y="185.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M6 4H4v18h16V4h-2M8 2h8v5H8zM8 14l3 3 5-6" stroke="#a3f4d1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
+  <text x="60" y="203.5">Testing</text>
+  <!-- Debugging -->
+  <svg x="228.5" y="185.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M7 11a5 5 0 0 1 10 0v5a5 5 0 0 1-10 0zM9 6V4l-2-2M15 6V4l2-2M7 10L3 8M17 10l4-2M3 14h4M17 14h4M7 17l-4 3M17 17l4 3M12 12v9" stroke="#ffc591" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
+  <text x="264" y="203.5">Debugging</text>
+</g>
+</svg>

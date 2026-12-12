@@ -17,6 +17,21 @@
 
 I’m **Nasif**, a Computer Science and Engineering student at AIUB in Bangladesh. I’ve built software for university payroll, trained models on housing data, and wired up an Arduino rickshaw prototype. My research takes me from the words people write to the light moving through an optical fiber.
 
+## Skills
+
+<p align="center">
+  <img src="./profile-art/skills-programming.svg" width="392" alt="Programming — Python, Java, C++, JavaScript, PHP, SQL, HTML5, CSS3.">
+  <img src="./profile-art/skills-web.svg" width="392" alt="Web &amp; developer tools — React, Tailwind CSS, Node.js, Express.js, Laravel, Vite, Git, GitHub.">
+  <img src="./profile-art/skills-data.svg" width="392" alt="Data science tools — PyTorch, scikit-learn, XGBoost, Jupyter, NumPy, pandas, Matplotlib, Seaborn.">
+  <img src="./profile-art/skills-ai.svg" width="392" alt="AI &amp; modeling — Machine learning, Deep learning, NLP, Computer vision, Time series, Anomaly detection, Self-supervised learning, Model evaluation.">
+  <img src="./profile-art/skills-databases.svg" width="392" alt="Databases &amp; reporting — Oracle SQL, PL/SQL, MySQL, Database design, Power BI, Advanced Excel, Reporting, Automation.">
+  <img src="./profile-art/skills-research.svg" width="392" alt="Research &amp; analysis — Data cleaning, Data preparation, Data mining, Data analysis, Visualization, Forecasting, Literature review, LaTeX.">
+  <img src="./profile-art/skills-engineering.svg" width="392" alt="Software &amp; hardware — Arduino, IoT, Circuit simulation, CAD, Unreal Engine 5, App development, Testing, Debugging.">
+  <img src="./profile-art/skills-professional.svg" width="392" alt="Professional skills — IT management, Technical support, Technical writing, Presentations, Microsoft Office, Canva, Leadership, Troubleshooting.">
+</p>
+
+🌐 **Languages** · Bangla (native) · English, Hindi and Arabic (intermediate)
+
 ## Selected builds
 
 <p align="center">
@@ -48,13 +63,12 @@ For IEEE OMLET 2026, I co-authored a simulation study of an As₂S₃ fiber as a
 A stored path can break when someone moves a file. In **SHARP**, we explored using fingerprints of the contents to resolve references across local and cloud storage. I presented the paper at iCONEECT 2026. [SHARP presentation ↗](https://github.com/Nasif17/Nasif/blob/main/assets/certificates/iconeect-2026-sharp-presentation.pdf)
 
 <details>
-<summary><b>More experiments and tools</b></summary>
+<summary><b>More experiments</b></summary>
 
 - **Language identification** · Supervised learning for identifying ethnic languages in Bangladesh from written text. [Explore the project ↗](https://github.com/Nasif17/RESEARCH-Ethnic-NLP-)
 - **Financial time series** · My undergraduate thesis explored self-supervised learning for detecting anomalies in currency markets.
 - **Medical imaging** · I reviewed self-supervised methods for segmentation, representation learning, and anomaly detection.
 - **Electronics and design** · An Arduino rickshaw controller, a traffic circuit simulation, a Class AB audio amplifier, and a shopping mall CAD model.
-- **Software and data** · Java, C++, Python, SQL, PyTorch, Pandas, Tailwind CSS, Laravel, Git, and Unreal Engine.
 
 </details>
 
