@@ -1,35 +1,236 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="232" viewBox="0 0 440 232" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="248" viewBox="0 0 440 248" role="img" aria-labelledby="title desc">
 <title id="title">AI &amp; modeling</title>
 <desc id="desc">Machine learning, Deep learning, NLP, Computer vision, Time series, Anomaly detection, Self-supervised learning, Model evaluation.</desc>
-<style>text {font-family:Arial, Helvetica, sans-serif}</style>
-<rect x="4" y="4" width="432" height="224" rx="12" fill="#101a24" stroke="#354958" stroke-width="1.2"/>
-<text x="24" y="40" fill="#c4afff" font-size="22" font-weight="700">AI &amp; modeling</text>
-<g stroke="#c4afff" fill="none" stroke-width="1.5"><path d="M331 33h20l9-9h33m-33 14h14l6-6h32" opacity=".58"/><circle cx="396" cy="24" r="3"/><circle cx="413" cy="32" r="2" fill="#c4afff"/></g>
-<path d="M24 56h392" stroke="#30414f"/>
+<style>
+  text { font-family: Arial, Helvetica, sans-serif; }
+  .shell { transform-origin: 220px 124px; }
+  .turn, .upright, .lift, .face, .logo { transform-origin: 0 0; }
+  .edge { stroke-dasharray: 76 1252; }
+  .current { stroke-dasharray: 9 85; }
+  .shine, .active, .light { opacity: 0; }
+  @keyframes bank {
+    0%, 100% { transform: perspective(900px) rotateY(-3deg) rotateX(1.4deg) skewY(-.33deg); }
+    50% { transform: perspective(900px) rotateY(3deg) rotateX(-1.4deg) skewY(.33deg); }
+  }
+  @keyframes turn { to { transform: rotate(360deg); } }
+  @keyframes upright { to { transform: rotate(-360deg); } }
+  @keyframes float {
+    0%, 100% { transform: translateY(1.5px); }
+    50% { transform: translateY(-2.5px); }
+  }
+  @keyframes orbit { to { stroke-dashoffset: -1328; } }
+  @keyframes transmit { to { stroke-dashoffset: -94; } }
+  @keyframes reflect {
+    0%, 47% { transform: translateX(-160px); opacity: 0; }
+    54%, 88% { opacity: .9; }
+    98%, 100% { transform: translateX(740px); opacity: 0; }
+  }
+  @keyframes flip {
+    0%, 36%, 100% { transform: none; }
+    8% { transform: translate(1px,-2px) perspective(120px) rotateY(-50deg) rotateX(14deg) rotateZ(-5deg); }
+    17% { transform: translate(-1px,-4px) perspective(120px) rotateY(18deg) rotateX(-11deg) scale(1.1); }
+    25% { transform: translateY(-2px) perspective(120px) rotateY(-5deg) scale(1.03); }
+  }
+  @keyframes advance {
+    0%, 36%, 100% { transform: none; }
+    8% { transform: translate(-3px,-1px); }
+    17% { transform: translate(1px,-.5px) scale(1.06); }
+  }
+  @keyframes light {
+    0%, 37%, 100% { opacity: 0; }
+    13% { opacity: 1; }
+    23% { opacity: .55; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .shell { animation: bank 8s ease-in-out var(--phase) infinite; }
+    .turn { animation: turn 9s linear var(--phase) infinite; }
+    .upright { animation: upright 9s linear var(--phase) infinite; }
+    .lift { animation: float 3.4s ease-in-out var(--phase) infinite; }
+    .edge { animation: orbit 6.8s linear var(--phase) infinite; }
+    .current { animation: transmit 2.8s linear var(--phase) infinite; }
+    .shine { animation: reflect 7.2s ease-in-out var(--phase) infinite; }
+    .face { animation: flip 7.2s cubic-bezier(.4,0,.22,1) var(--beat) infinite; }
+    .logo { animation: advance 7.2s ease-in-out var(--beat) infinite; }
+    .active, .light { animation: light 7.2s ease-in-out var(--beat) infinite; }
+  }
+</style>
+<defs>
+  <linearGradient id="surface" x2=".82" y2="1">
+    <stop stop-color="#182f40"/>
+    <stop offset=".38" stop-color="#101c2c"/>
+    <stop offset="1" stop-color="#0c1422"/>
+  </linearGradient>
+  <linearGradient id="metal" x2=".95" y2=".3">
+    <stop stop-color="#30415a"/>
+    <stop offset=".28" stop-color="#c4afff" stop-opacity=".68"/>
+    <stop offset=".61" stop-color="#2b4256"/>
+    <stop offset="1" stop-color="#536b89"/>
+  </linearGradient>
+  <linearGradient id="glass" x2=".3" y2="1">
+    <stop stop-color="#273c52"/>
+    <stop offset=".55" stop-color="#172639"/>
+    <stop offset="1" stop-color="#101926"/>
+  </linearGradient>
+  <linearGradient id="spark">
+    <stop stop-color="#c4afff" stop-opacity="0"/>
+    <stop offset=".42" stop-color="#c4afff" stop-opacity=".09"/>
+    <stop offset=".48" stop-color="#ffffff" stop-opacity=".11"/>
+    <stop offset=".51" stop-color="#c4afff" stop-opacity=".03"/>
+    <stop offset="1" stop-color="#c4afff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="focus">
+    <stop stop-color="#c4afff" stop-opacity=".23"/>
+    <stop offset="1" stop-color="#c4afff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="aura">
+    <stop stop-color="#c4afff" stop-opacity=".58"/>
+    <stop offset="1" stop-color="#c4afff" stop-opacity="0"/>
+  </radialGradient>
+  <rect id="panel" x="9" y="8" width="422" height="226" rx="13"/>
+  <clipPath id="bevel"><use href="#panel"/></clipPath>
+  <path id="tile" d="M-10 -15H10L15 -10V10L10 15H-10L-15 10V-10Z"/>
+  <g id="base">
+    <ellipse cy="10" rx="18" ry="10" fill="#020812" opacity=".7"/>
+    <use href="#tile" y="2.5" fill="#101a2a" stroke="#45637a" stroke-width=".9"/>
+  </g>
+  <g id="keycap">
+    <use href="#tile" y="2" fill="url(#metal)" opacity=".85"/>
+    <use href="#tile" fill="url(#glass)" stroke="#49647a" stroke-width=".9"/>
+    <path d="M-14.5 -10L-10 -14.5H10" fill="none" stroke="#e5ffff" opacity=".4"/>
+  </g>
+  <g id="highlight">
+    <ellipse rx="24" ry="24" fill="url(#aura)"/>
+    <rect x="-12" y="-16" width="184" height="32" rx="5" fill="url(#focus)"/>
+  </g>
+</defs>
+<g style="--phase:-3.1s">
+<g class="shell">
+  <use href="#panel" y="6" fill="#060d1b" stroke="#283c53"/>
+  <use href="#panel" y="4" fill="url(#metal)" stroke="#253f56"/>
+  <use href="#panel" y="2" fill="#0d1729"/>
+  <use href="#panel" fill="url(#surface)" stroke="url(#metal)" stroke-width="1.3"/>
+  <g clip-path="url(#bevel)">
+    <ellipse cx="388" cy="38" rx="162" ry="80" fill="url(#aura)" opacity=".26"/>
+    <path d="M9 59H431M220 74V217" stroke="#a2c2d7" stroke-opacity=".14"/>
+    <g transform="skewX(-24)">
+      <rect class="shine" x="-68" width="136" height="250" fill="url(#spark)"/>
+    </g>
+  </g>
+  <use href="#panel" class="edge" fill="none" stroke="#c4afff" stroke-linecap="round" stroke-width="1.8"/>
+</g>
+<text x="24" y="41" fill="#c4afff" font-size="22" font-weight="700">AI &amp; modeling</text>
+<g stroke="#c4afff" stroke-width="1.2" fill="none" stroke-linecap="round">
+  <path d="M298 35h24l10-10h36M320 44h19l9-9h20" opacity=".35"/>
+  <path class="current" d="M298 35h24l10-10h36M320 44h19l9-9h20" stroke-width="2"/>
+  <circle cx="298" cy="35" r="2.2"/><circle cx="320" cy="44" r="1.8"/>
+</g>
+<g transform="translate(392 33)">
+  <ellipse rx="24" ry="6" cy="18" fill="url(#aura)"/>
+  <ellipse rx="21" ry="4" cy="18" fill="none" stroke="#c4afff" stroke-opacity=".4"/>
+  <g class="lift">
+    <g transform="translate(0 8) scale(1 .45)"><polygon class="turn" points="17.50,0.00 8.75,15.16 -8.75,15.16 -17.50,0.00 -8.75,-15.16 8.75,-15.16" fill="#c4afff" fill-opacity="0.12" stroke="#c4afff" stroke-width="1.7" stroke-linejoin="round"/></g>
+    <g transform="translate(0 0) scale(1 .45)"><polygon class="turn" points="17.50,0.00 8.75,15.16 -8.75,15.16 -17.50,0.00 -8.75,-15.16 8.75,-15.16" fill="#c4afff" fill-opacity="0.14" stroke="#c4afff" stroke-width="1.7" stroke-linejoin="round"/></g>
+    <g transform="translate(0 -8) scale(1 .45)"><g class="turn">
+      <g transform="translate(17.50 0.00)"><path class="upright" d="M0 0V35.56" stroke="#c4afff" stroke-width="1.1" opacity=".8"/></g>
+      <g transform="translate(8.75 15.16)"><path class="upright" d="M0 0V35.56" stroke="#c4afff" stroke-width="1.1" opacity=".8"/></g>
+      <g transform="translate(-8.75 15.16)"><path class="upright" d="M0 0V35.56" stroke="#c4afff" stroke-width="1.1" opacity=".8"/></g>
+      <g transform="translate(-17.50 0.00)"><path class="upright" d="M0 0V35.56" stroke="#c4afff" stroke-width="1.1" opacity=".8"/></g>
+      <g transform="translate(-8.75 -15.16)"><path class="upright" d="M0 0V35.56" stroke="#c4afff" stroke-width="1.1" opacity=".8"/></g>
+      <g transform="translate(8.75 -15.16)"><path class="upright" d="M0 0V35.56" stroke="#c4afff" stroke-width="1.1" opacity=".8"/></g>
+    </g></g>
+    <g transform="translate(0 -8) scale(1 .45)"><polygon class="turn" points="17.50,0.00 8.75,15.16 -8.75,15.16 -17.50,0.00 -8.75,-15.16 8.75,-15.16" fill="#c4afff" fill-opacity="0.28" stroke="#c4afff" stroke-width="1.7" stroke-linejoin="round"/></g>
+    <circle r="2.8" fill="#efffff"/>
+  </g>
+</g>
 <g fill="#edf4f5" font-size="16.5">
   <!-- Machine learning -->
-  <svg x="24.5" y="68.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M4 5l7 7-7 7M20 5l-7 7 7 7M4 3a2 2 0 1 0 .01 0M4 17a2 2 0 1 0 .01 0M20 3a2 2 0 1 0 .01 0M20 17a2 2 0 1 0 .01 0M12 9a3 3 0 1 0 .01 0" stroke="#bda8ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
-  <text x="60" y="86.5">Machine learning</text>
+  <g transform="translate(37 85)" style="--beat:-3.10s">
+    <use href="#base"/>
+    <use class="active" href="#highlight"/>
+    <g class="face">
+      <use href="#keycap"/>
+      <use href="#tile" class="light" fill="none" stroke="#c4afff" stroke-width="1.4"/>
+      <g class="logo"><svg x="-12.5" y="-12.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M4 5l7 7-7 7M20 5l-7 7 7 7M4 3a2 2 0 1 0 .01 0M4 17a2 2 0 1 0 .01 0M20 3a2 2 0 1 0 .01 0M20 17a2 2 0 1 0 .01 0M12 9a3 3 0 1 0 .01 0" stroke="#bda8ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg></g>
+    </g>
+    <text x="23" y="5.5">Machine learning</text>
+  </g>
   <!-- Deep learning -->
-  <svg x="228.5" y="68.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5" stroke="#8fe5ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
-  <text x="264" y="86.5">Deep learning</text>
+  <g transform="translate(241 85)" style="--beat:-2.58s">
+    <use href="#base"/>
+    <use class="active" href="#highlight"/>
+    <g class="face">
+      <use href="#keycap"/>
+      <use href="#tile" class="light" fill="none" stroke="#c4afff" stroke-width="1.4"/>
+      <g class="logo"><svg x="-12.5" y="-12.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5" stroke="#8fe5ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg></g>
+    </g>
+    <text x="23" y="5.5">Deep learning</text>
+  </g>
   <!-- NLP -->
-  <svg x="24.5" y="107.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M4 3h16q2 0 2 2v11q0 2-2 2H9l-5 4v-4q-2 0-2-2V5q0-2 2-2zM7 8h10M7 13h6" stroke="#99f0ce" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
-  <text x="60" y="125.5">NLP</text>
+  <g transform="translate(37 126)" style="--beat:-2.21s">
+    <use href="#base"/>
+    <use class="active" href="#highlight"/>
+    <g class="face">
+      <use href="#keycap"/>
+      <use href="#tile" class="light" fill="none" stroke="#c4afff" stroke-width="1.4"/>
+      <g class="logo"><svg x="-12.5" y="-12.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M4 3h16q2 0 2 2v11q0 2-2 2H9l-5 4v-4q-2 0-2-2V5q0-2 2-2zM7 8h10M7 13h6" stroke="#99f0ce" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg></g>
+    </g>
+    <text x="23" y="5.5">NLP</text>
+  </g>
   <!-- Computer vision -->
-  <svg x="228.5" y="107.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M2 12q10-14 20 0-10 14-20 0zM12 9a3 3 0 1 0 .01 0" stroke="#ffbe99" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
-  <text x="264" y="125.5">Computer vision</text>
+  <g transform="translate(241 126)" style="--beat:-1.69s">
+    <use href="#base"/>
+    <use class="active" href="#highlight"/>
+    <g class="face">
+      <use href="#keycap"/>
+      <use href="#tile" class="light" fill="none" stroke="#c4afff" stroke-width="1.4"/>
+      <g class="logo"><svg x="-12.5" y="-12.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M2 12q10-14 20 0-10 14-20 0zM12 9a3 3 0 1 0 .01 0" stroke="#ffbe99" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg></g>
+    </g>
+    <text x="23" y="5.5">Computer vision</text>
+  </g>
   <!-- Time series -->
-  <svg x="24.5" y="146.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M2 13h4l3-9 5 16 3-10 2 3h3" stroke="#92e7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
-  <text x="60" y="164.5">Time series</text>
+  <g transform="translate(37 167)" style="--beat:-1.32s">
+    <use href="#base"/>
+    <use class="active" href="#highlight"/>
+    <g class="face">
+      <use href="#keycap"/>
+      <use href="#tile" class="light" fill="none" stroke="#c4afff" stroke-width="1.4"/>
+      <g class="logo"><svg x="-12.5" y="-12.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M2 13h4l3-9 5 16 3-10 2 3h3" stroke="#92e7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg></g>
+    </g>
+    <text x="23" y="5.5">Time series</text>
+  </g>
   <!-- Anomaly detection -->
-  <svg x="228.5" y="146.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M3 17l4-4 4 2 5-6 5 4M16 3a2.5 2.5 0 1 0 .01 0M3 21h18" stroke="#f6a9c7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
-  <text x="264" y="164.5">Anomaly detection</text>
+  <g transform="translate(241 167)" style="--beat:-0.80s">
+    <use href="#base"/>
+    <use class="active" href="#highlight"/>
+    <g class="face">
+      <use href="#keycap"/>
+      <use href="#tile" class="light" fill="none" stroke="#c4afff" stroke-width="1.4"/>
+      <g class="logo"><svg x="-12.5" y="-12.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M3 17l4-4 4 2 5-6 5 4M16 3a2.5 2.5 0 1 0 .01 0M3 21h18" stroke="#f6a9c7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg></g>
+    </g>
+    <text x="23" y="5.5">Anomaly detection</text>
+  </g>
   <!-- Self-supervised learning -->
-  <svg x="24.5" y="185.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M4 9A8.5 8.5 0 0 1 20 8M20 3v6h-6M20 15A8.5 8.5 0 0 1 4 16M4 21v-6h6M10 12l2 2 3-4" stroke="#c6b6ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
-  <text x="60" y="195" font-size="15.5">Self-supervised<tspan x="60" dy="17">learning</tspan></text>
+  <g transform="translate(37 208)" style="--beat:-0.43s">
+    <use href="#base"/>
+    <use class="active" href="#highlight"/>
+    <g class="face">
+      <use href="#keycap"/>
+      <use href="#tile" class="light" fill="none" stroke="#c4afff" stroke-width="1.4"/>
+      <g class="logo"><svg x="-12.5" y="-12.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M4 9A8.5 8.5 0 0 1 20 8M20 3v6h-6M20 15A8.5 8.5 0 0 1 4 16M4 21v-6h6M10 12l2 2 3-4" stroke="#c6b6ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg></g>
+    </g>
+    <text x="23" y="-3" font-size="15.5">Self-supervised<tspan x="23" dy="17">learning</tspan></text>
+  </g>
   <!-- Model evaluation -->
-  <svg x="228.5" y="185.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M21 12a9 9 0 1 1-5-8M8 11l4 4L22 4" stroke="#a2f3d2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg>
-  <text x="264" y="203.5">Model evaluation</text>
+  <g transform="translate(241 208)" style="--beat:-7.11s">
+    <use href="#base"/>
+    <use class="active" href="#highlight"/>
+    <g class="face">
+      <use href="#keycap"/>
+      <use href="#tile" class="light" fill="none" stroke="#c4afff" stroke-width="1.4"/>
+      <g class="logo"><svg x="-12.5" y="-12.5" width="25" height="25" viewBox="0 0 24 24" fill="#f2f6ff"><path d="M21 12a9 9 0 1 1-5-8M8 11l4 4L22 4" stroke="#a2f3d2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="none"/></svg></g>
+    </g>
+    <text x="23" y="5.5">Model evaluation</text>
+  </g>
+</g>
 </g>
 </svg>
